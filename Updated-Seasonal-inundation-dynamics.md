@@ -2,7 +2,7 @@
 
 ### 1. Strategic Context: The Evolution of Wetland Monitoring
 
-In the complex, high-relief topography of Rwanda, monitoring wetland dynamics requires a level of temporal and spatial precision that traditional single-sensor approaches fail to provide. Wetlands in this region are characterized by rapid, seasonal fluctuations in inundation and high levels of vegetative diversity, particularly in the Kigali region and along the Akagera river system. Relying solely on optical data results in significant data gaps due to persistent tropical cloud cover, while relying exclusively on radar can lead to signal ambiguities in dense, high-biomass vegetation.The improved_RwWetDynamic framework represents a paradigm shift in geospatial accuracy by moving beyond mono-sensor limitations. By integrating Sentinel-1 Synthetic Aperture Radar (SAR) with multi-generational multispectral data, this framework captures the nuances of seasonal inundation that were previously obscured. The objective of this document is to detail the technical synthesis of SAR and harmonized multispectral data (Landsat and Sentinel-2) to create a robust, high-cadence inundation model. This multi-sensor approach ensures that hydrological transitions—from permanent open water to seasonal emergent vegetation—are monitored with scientific rigor, regardless of atmospheric conditions or terrain complexity.
+In the complex, high-relief topography of Rwanda, monitoring wetland dynamics requires a level of temporal and spatial precision that traditional single-sensor approaches fail to provide. Wetlands in this region are characterized by rapid, seasonal fluctuations in inundation and high levels of vegetative diversity, particularly in the Kigali region and along the Akagera river system. Relying solely on optical data results in significant data gaps due to persistent tropical cloud cover, while relying exclusively on radar can lead to signal ambiguities in dense, high-biomass vegetation.This improved script framework represents a paradigm shift in geospatial accuracy by moving beyond mono-sensor limitations. By integrating Sentinel-1 Synthetic Aperture Radar (SAR) with multi-generational multispectral data, this framework captures the nuances of seasonal inundation that were previously obscured. The objective of this document is to detail the technical synthesis of SAR and harmonized multispectral data (Landsat and Sentinel-2) to create a robust, high-cadence inundation model. This multi-sensor approach ensures that hydrological transitions—from permanent open water to seasonal emergent vegetation—are monitored with scientific rigor, regardless of atmospheric conditions or terrain complexity.
 
 ### 2. Multi-Source Data Architecture and Pre-processing
 
@@ -54,7 +54,7 @@ The topoUnsuit class is a critical logic gate within the framework. It is calcul
 
 ### 5. Advanced Classification: Spectral Unmixing and Fuzzy Logic
 
-Standard "hard" classification is insufficient for the transition zones of Rwandan wetlands. The improved_RwWetDynamic framework utilizes  Linear Spectral Unmixing  to determine the fractional composition of each pixel across six spectral bands.
+Standard "hard" classification is insufficient for the transition zones of Rwandan wetlands. This improved script framework utilizes  Linear Spectral Unmixing  to determine the fractional composition of each pixel across six spectral bands.
 
 #### Multi-Band Endmember Model
 
@@ -74,7 +74,7 @@ Distinguishing between dense flooded Papyrus and Phragmites (reeds) is a primary
 
 ### 7. Synthesis and Technical Conclusion
 
-The improved_RwWetDynamic framework transforms raw GEE data into a high-fidelity decision-support tool. By moving away from discrete spectral thresholds and embracing a fusion-based, fuzzy-logic approach, the system captures the continuum of "wetness" with unprecedented clarity across Rwanda’s variable terrain.
+The improved script framework transforms raw GEE data into a high-fidelity decision-support tool. By moving away from discrete spectral thresholds and embracing a fusion-based, fuzzy-logic approach, the system captures the continuum of "wetness" with unprecedented clarity across Rwanda’s variable terrain.
 #### Critical Technical Takeaways:
 
   - **1. Signal Stabilization:**  The Refined Lee Filter, processed in Natural units and converted back to dB, is essential for preserving the spatial integrity of wetland boundaries against SAR speckle.

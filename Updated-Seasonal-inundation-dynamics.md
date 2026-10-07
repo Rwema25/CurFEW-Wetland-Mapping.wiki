@@ -806,6 +806,8 @@ Seasonally Flooded Area (Ha):
 ```
 
 Summary: Multi-Sensor Methodology & Species Separation Mechanism
+
+
                          TOPOGRAPHIC & OPTICAL MASK
                HAND < 15m, Slope < 3° & Sentinel-2 NDVI > 0.60
                                    │

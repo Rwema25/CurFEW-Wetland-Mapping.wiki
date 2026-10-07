@@ -804,3 +804,29 @@ Seasonally Flooded Area (Ha):
 -> Total Dynamic Wetland Footprint (Ha):
 5625
 ```
+
+Summary: Multi-Sensor Methodology & Species Separation Mechanism
+                         TOPOGRAPHIC & OPTICAL MASK
+               HAND < 15m, Slope < 3° & Sentinel-2 NDVI > 0.60
+                                   │
+                                   ▼
+                       SENTINEL-1 SAR PROCESSING
+                Refined Lee Speckle Filter (Natural Units)
+                                   │
+                 ┌─────────────────┴─────────────────┐
+                 ▼                                   ▼
+        SPECULAR REFLECTION                 DOUBLE-BOUNCE SCATTERING
+     VH < -20 dB & VV < -16 dB            VV > -11.0 dB or VH > -15.5 dB
+                 │                                   │
+                 ▼                                   ▼
+             Open Water                  Flooded Dense Vegetation
+                                                     │
+                                                     ▼
+                                           CANOPY TEXTURE ANALYSIS
+                                        3x3 Local StdDev on VH (vh_texture)
+                                                     │
+                                 ┌───────────────────┴───────────────────┐
+                                 ▼                                       ▼
+                       HIGH TEXTURE (> Threshold)              LOW TEXTURE (≤ Threshold)
+                            Flooded Papyrus                   Flooded Reeds (Phragmites)
+                       (Fluffy spherical umbels)               (Uniform vertical stalks)
